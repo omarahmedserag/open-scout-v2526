@@ -5,8 +5,8 @@
 #include <LiquidCrystal.h>
 
 // === WIFI CONFIGURATION ===
-const char* WIFI_SSID = "John_A16";      // Change this
-const char* WIFI_PASSWORD = "kingtolu";  // Change this
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
 
 // === WIFI STATE ===
 volatile bool wifiConnected = false;

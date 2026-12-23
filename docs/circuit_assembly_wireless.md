@@ -32,7 +32,7 @@ Connect to Arduino Uno:
 
 ## Step 2: Upload Transmitter Code (Remote Control)
 
-1. Open `OpenScoutTransmitterCode/OpenScoutTransmitterCode.ino`  
+1. Open `../arduino/transmitter/OpenScoutTransmitterCode.ino`
 2. In the Arduino IDE:  
    - **Tools → Board:** select **Arduino Uno**  
    - **Tools → Port:** select the COM port  

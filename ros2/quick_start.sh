@@ -1,4 +1,8 @@
 #!/bin/bash
+set -e
+
+SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+cd "$SCRIPT_DIR"
 
 # Quick Start Script for ROS 2 Arduino Bridge
 
@@ -7,10 +11,10 @@ echo "Arduino ROS 2 Bridge - Quick Start"
 echo "======================================"
 echo ""
 
-# Check if in correct directory
+# Check for the Compose file
 if [ ! -f "docker-compose.yml" ]; then
     echo "ERROR: docker-compose.yml not found!"
-    echo "Please run this script from the ros2_bridge directory"
+    echo "Please keep this script in the ros2 directory"
     exit 1
 fi
 

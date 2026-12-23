@@ -149,7 +149,7 @@ Connect to Arduino Uno:
 
 **Upload to Arduino Uno:**
 
-1. Open `OpenScoutTransmitterCode/OpenScoutTransmitterCode.ino`
+1. Open `../arduino/transmitter/OpenScoutTransmitterCode.ino`
 2. Select **Tools → Board → Arduino Uno**
 3. Select your COM port
 4. Click **Upload**
@@ -171,7 +171,7 @@ Connect to Arduino Uno:
 
 ## Step 3: Configure WiFi Settings
 
-1. Open `wifi_manager.cpp` file
+1. Open `../arduino/robot/wifi_manager.cpp`
 2. Update WiFi credentials:
    - Change `WIFI_SSID` to your network name
    - Change `WIFI_PASSWORD` to your network password
@@ -192,7 +192,7 @@ Connect to Arduino Uno:
 
 ## Step 5: Upload Robot Code
 
-1. Open `OpenScoutArduinoCode/OpenScoutArduinoCode.ino`
+1. Open `../arduino/robot/OpenScoutArduinoCode.ino`
 2. Select your board: **Tools → Board → Arduino GIGA R1 WiFi**
 3. Select port: **Tools → Port → (your port)**
 4. Click **Upload**
@@ -209,9 +209,9 @@ Use the Arduino IP from Serial Monitor in these commands:
 
 **Terminal 1 (Start Bridge):**
 ```bash
-cd OpenScoutROS
-docker-compose build
-docker-compose run ros python3 /app/ros_bridge.py YOUR_ARDUINO_IP
+cd ros2
+docker compose build
+docker compose run ros python3 /app/ros_bridge.py YOUR_ARDUINO_IP
 ```
 
 **Terminal 2 (Start Teleop):**
@@ -222,7 +222,7 @@ docker exec -it CONTAINER_ID bash -c "source /opt/ros/humble/setup.bash && ros2 
 Replace `YOUR_ARDUINO_IP` with the IP shown in Arduino Serial Monitor.
 Replace `CONTAINER_ID` with the container ID from Terminal 1.
 
-**Alternatively**: Use the provided `.sh` scripts: `./quick_start.sh` and `./start_teleop.sh`
+**Alternatively**: From the `ros2/` directory, use `./quick_start.sh` and `./start_teleop.sh`.
 
 ---
 

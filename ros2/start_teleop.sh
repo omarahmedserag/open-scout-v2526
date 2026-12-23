@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 # Start teleop_twist_keyboard in running container
 

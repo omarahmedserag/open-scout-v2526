@@ -11,7 +11,7 @@
 
 Source: [Motor Driver Pinout Link](https://components101.com/modules/l293n-motor-driver-module)
 
-![alt text](Images/motor_pinouts.png)
+![alt text](images/motor_pinouts.png)
 
 Source: [Motor PinOut Connections (Power & Encoder)](http://www.cqrobot.wiki/index.php/DC_Gearmotor_SKU:_CQR37D)
 
@@ -20,7 +20,7 @@ Source: [Motor PinOut Connections (Power & Encoder)](http://www.cqrobot.wiki/ind
 
 The schematic for the openscout can be used as an reference for building/connecting the components:
 
-![alt text](Images/schematics.png)
+![alt text](images/schematics.png)
 
 ---
 
@@ -115,7 +115,7 @@ Connect:
 
 ## Step 2: Configure WiFi Settings
 
-1. Open `wifi_manager.cpp` in the Arduino IDE  
+1. Open `../arduino/robot/wifi_manager.cpp` in the Arduino IDE
 2. Set your WiFi network credentials:  
    - `WIFI_SSID` → your network name  
    - `WIFI_PASSWORD` → your network password  
@@ -125,7 +125,7 @@ Connect:
 
 ## Step 3: Upload Robot Controller Code
 
-1. Open `OpenScoutArduinoCode/OpenScoutArduinoCode.ino`  
+1. Open `../arduino/robot/OpenScoutArduinoCode.ino`
 2. In the Arduino IDE:  
    - **Tools → Board:** select **Arduino GIGA R1 WiFi**  
    - **Tools → Port:** choose the correct port  
@@ -142,7 +142,7 @@ Connect:
 
 1. Use Docker Compose to start the ROS bridge:  
    ```bash
-   cd OpenScoutROS
-   docker-compose build
-   docker-compose run ros python3 /app/ros_bridge.py YOUR_ARDUINO_IP
+   cd ros2
+   docker compose build
+   docker compose run ros python3 /app/ros_bridge.py YOUR_ARDUINO_IP
 
